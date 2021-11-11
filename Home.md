@@ -1,4 +1,3 @@
-Welcome to the Integrate wiki!
 Welcome to the Group19-2021 wiki!
 
 ## Introduction
