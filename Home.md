@@ -38,10 +38,8 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 
 ## Gantt chart
 [Gantt chart](https://ufile.io/58csrth0)
-[Gantt chart](https://github.com/Victoriaia1/Group19/blob/master/Gantt%20chart.png)
 
 ## Risk register
-[risk register](https://github.com/Victoriaia1/Group19-2021/blob/main/risk%20register.docx)
 [risk register](https://ufile.io/lu0268tr)
 
 ## User Acceptance Tests
