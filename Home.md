@@ -46,3 +46,8 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 
 ## User Acceptance Tests
 [User Acceptance Tests ](https://github.com/Victoriaia1/Group19/blob/master/User%20Acceptance%20Tests%20Group19.xlsx)
+
+## Progress Report
+[Progress report- week3](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report-week3.docx)
+[Progress report- week5](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report-Week5.docx)
+[Progress report- week7](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report%20-Week%207.docx)
