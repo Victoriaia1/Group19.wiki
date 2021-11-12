@@ -34,12 +34,12 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 | Total |--|--|--|920$
 
 ## Iteration Meeting reports
-[Meeting report Iteration 1](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%201.docx)
-[Meeting report Iteration 2](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%202.docx)
-[Meeting report Iteration 3](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%203.docx)
+* [Meeting report Iteration 1](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%201.docx)
+* [Meeting report Iteration 2](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%202.docx)
+* [Meeting report Iteration 3](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%203.docx)
 
 ## Gantt chart
-[Gantt chart](https://github.com/Victoriaia1/Group19/blob/master/Gantt%20chart%20Iteration123.pdf)
+[Gantt chart Iteration 1 2 3](https://github.com/Victoriaia1/Group19/blob/master/Gantt%20chart%20Iteration123.pdf)
 
 ## Risk register
 [risk register](https://github.com/Victoriaia1/Group19/blob/master/risk%20register.docx)
