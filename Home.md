@@ -20,7 +20,9 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 
 
 ## Persona
-[Persona](https://github.com/Victoriaia1/Group19/blob/master/Persona.docx)
+* [Persona1](https://github.com/Victoriaia1/Group19/blob/master/Persona1.docx)
+* [Persona2](https://github.com/Victoriaia1/Group19/blob/master/Persona2.docx)
+* [Persona3](https://github.com/Victoriaia1/Group19/blob/master/Persona3.docx)
 
 ## Resource list 
 
@@ -48,6 +50,6 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 [User Acceptance Tests ](https://github.com/Victoriaia1/Group19/blob/master/User%20Acceptance%20Tests%20Group19.xlsx)
 
 ## Progress Report
-[Progress report- week3](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report-week3.docx)
-[Progress report- week5](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report-Week5.docx)
-[Progress report- week7](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report%20-Week%207.docx)
+* [Progress report- week3](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report-week3.docx)
+* [Progress report- week5](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report-Week5.docx)
+* [Progress report- week7](https://github.com/Victoriaia1/Group19/blob/master/Progress%20Report%20-Week%207.docx)
