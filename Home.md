@@ -20,7 +20,7 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 
 
 ## Persona
-[Persona](https://ufile.io/t92dm96l)
+[Persona](https://github.com/Victoriaia1/Group19/blob/master/Persona.docx)
 
 ## Resource list 
 
@@ -34,13 +34,15 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 | Total |--|--|--|920$
 
 ## Iteration Meeting reports
-[Iteration Meeting reports](https://ufile.io/rm5cc36b)
+[Meeting report Iteration 1](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%201.docx)
+[Meeting report Iteration 2](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%202.docx)
+[Meeting report Iteration 3](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%203.docx)
 
 ## Gantt chart
-[Gantt chart](https://ufile.io/58csrth0)
+[Gantt chart](https://github.com/Victoriaia1/Group19/blob/master/Gantt%20chart%20Iteration123.pdf)
 
 ## Risk register
-[risk register](https://ufile.io/lu0268tr)
+[risk register](https://github.com/Victoriaia1/Group19/blob/master/risk%20register.docx)
 
 ## User Acceptance Tests
-[User Acceptance Tests ](https://ufile.io/dh24zqae)
+[User Acceptance Tests ](https://github.com/Victoriaia1/Group19/blob/master/User%20Acceptance%20Tests%20Group19.xlsx)
