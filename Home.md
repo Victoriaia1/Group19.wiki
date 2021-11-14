@@ -1,4 +1,4 @@
-Welcome to the Group19-2021 wiki!
+Welcome to the Group19 wiki!
 
 ## Introduction
 This is our agile project , our group is (no. 19)
