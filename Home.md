@@ -41,7 +41,7 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 * [Meeting report Iteration 3](https://github.com/Victoriaia1/Group19/blob/master/Meeting%20Report%20Iteration%203.docx)
 
 ## Gantt chart
-[Gantt chart Iteration 1 2 3](https://github.com/Victoriaia1/Group19/blob/master/Gantt%20chart%20Iteration123.pdf)
+[Gantt chart Iteration 1 2 3](https://github.com/Victoriaia1/Group19/blob/master/Gantt%20chart%20Iteration123.xlsx)
 
 ## Risk register
 [risk register](https://github.com/Victoriaia1/Group19/blob/master/risk%20register.docx)
